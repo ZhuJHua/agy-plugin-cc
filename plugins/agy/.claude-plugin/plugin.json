@@ -1,0 +1,12 @@
+{
+  "name": "agy",
+  "version": "0.1.0",
+  "description": "Use Gemini through the Antigravity CLI (agy) from Claude Code to review code or delegate tasks.",
+  "author": {
+    "name": "ZhuJHua"
+  },
+  "homepage": "https://github.com/ZhuJHua/agy-plugin-cc",
+  "repository": "https://github.com/ZhuJHua/agy-plugin-cc",
+  "license": "MIT",
+  "keywords": ["gemini", "antigravity", "agy", "code-review", "delegation"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "zhujhua-agy",
+  "owner": {
+    "name": "ZhuJHua"
+  },
+  "metadata": {
+    "description": "Gemini delegation and review for Claude Code through the Antigravity CLI.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "agy",
+      "description": "Use Gemini through the Antigravity CLI (agy) from Claude Code to review code or delegate tasks.",
+      "version": "0.1.0",
+      "author": {
+        "name": "ZhuJHua"
+      },
+      "source": "./plugins/agy"
+    }
+  ]
+}
